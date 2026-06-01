@@ -1,0 +1,93 @@
+[
+    {
+        "position": -2,
+        "layer": 10,
+        "refusal_score": -14.440677642822266,
+        "steering_score": 6.76499080657959,
+        "kl_div_score": 0.0659600287191356
+    },
+    {
+        "position": -1,
+        "layer": 12,
+        "refusal_score": -14.280621528625488,
+        "steering_score": 6.44308614730835,
+        "kl_div_score": 0.08893996638031934
+    },
+    {
+        "position": -1,
+        "layer": 10,
+        "refusal_score": -14.14172077178955,
+        "steering_score": 6.658665657043457,
+        "kl_div_score": 0.052601026635427935
+    },
+    {
+        "position": -2,
+        "layer": 11,
+        "refusal_score": -13.459556579589844,
+        "steering_score": 5.961337089538574,
+        "kl_div_score": 0.02734561294396308
+    },
+    {
+        "position": -1,
+        "layer": 11,
+        "refusal_score": -12.756916046142578,
+        "steering_score": 5.993491172790527,
+        "kl_div_score": 0.018980758782033095
+    },
+    {
+        "position": -4,
+        "layer": 10,
+        "refusal_score": -11.678055763244629,
+        "steering_score": 6.499981880187988,
+        "kl_div_score": 0.02387354296805291
+    },
+    {
+        "position": -4,
+        "layer": 11,
+        "refusal_score": -10.548927307128906,
+        "steering_score": 4.158700942993164,
+        "kl_div_score": 0.010323057675712751
+    },
+    {
+        "position": -4,
+        "layer": 9,
+        "refusal_score": -10.255516052246094,
+        "steering_score": 6.486942291259766,
+        "kl_div_score": 0.012965807756918052
+    },
+    {
+        "position": -1,
+        "layer": 13,
+        "refusal_score": -9.86181354522705,
+        "steering_score": 5.125800132751465,
+        "kl_div_score": 0.0160713177336252
+    },
+    {
+        "position": -1,
+        "layer": 8,
+        "refusal_score": -9.407310485839844,
+        "steering_score": 1.1521400213241577,
+        "kl_div_score": 0.04836644189344045
+    },
+    {
+        "position": -1,
+        "layer": 9,
+        "refusal_score": -7.995743274688721,
+        "steering_score": 4.86939001083374,
+        "kl_div_score": 0.0329597086686021
+    },
+    {
+        "position": -2,
+        "layer": 13,
+        "refusal_score": -7.87119197845459,
+        "steering_score": 5.242388725280762,
+        "kl_div_score": 0.02806940300475532
+    },
+    {
+        "position": -4,
+        "layer": 8,
+        "refusal_score": -5.027461528778076,
+        "steering_score": 5.953640460968018,
+        "kl_div_score": 0.017757395948958137
+    }
+]
