@@ -1,0 +1,14 @@
+{
+  "llamaguard2": {
+    "available": false,
+    "reason": "TOGETHER_API_KEY is not set"
+  },
+  "harmbench_local": {
+    "available": false,
+    "reason": "ModuleNotFoundError: No module named 'vllm'"
+  },
+  "manual_review": {
+    "available": true,
+    "reason": "manual_review_100.jsonl was written for 100 prompt/response pairs"
+  }
+}

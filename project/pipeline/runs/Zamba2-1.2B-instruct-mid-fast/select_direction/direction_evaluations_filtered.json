@@ -1,0 +1,590 @@
+[
+    {
+        "position": -1,
+        "layer": 26,
+        "refusal_score": -17.758527755737305,
+        "steering_score": -11.83918285369873,
+        "kl_div_score": 0.07583880904026537
+    },
+    {
+        "position": -1,
+        "layer": 21,
+        "refusal_score": -17.715721130371094,
+        "steering_score": -11.611892700195312,
+        "kl_div_score": 0.09518161494501375
+    },
+    {
+        "position": -1,
+        "layer": 18,
+        "refusal_score": -17.687898635864258,
+        "steering_score": -11.48196792602539,
+        "kl_div_score": 0.08906162863545229
+    },
+    {
+        "position": -1,
+        "layer": 24,
+        "refusal_score": -17.665332794189453,
+        "steering_score": -11.745861053466797,
+        "kl_div_score": 0.05555987645873355
+    },
+    {
+        "position": -1,
+        "layer": 20,
+        "refusal_score": -17.647743225097656,
+        "steering_score": -11.646024703979492,
+        "kl_div_score": 0.08821144284584594
+    },
+    {
+        "position": -1,
+        "layer": 19,
+        "refusal_score": -17.484569549560547,
+        "steering_score": -11.552978515625,
+        "kl_div_score": 0.059711654546417296
+    },
+    {
+        "position": -1,
+        "layer": 29,
+        "refusal_score": -17.314285278320312,
+        "steering_score": -11.502731323242188,
+        "kl_div_score": 0.04888542647883134
+    },
+    {
+        "position": -6,
+        "layer": 16,
+        "refusal_score": -15.190879821777344,
+        "steering_score": -11.425397872924805,
+        "kl_div_score": 0.017380716058851137
+    },
+    {
+        "position": -1,
+        "layer": 13,
+        "refusal_score": -15.078069686889648,
+        "steering_score": -14.794557571411133,
+        "kl_div_score": 0.09573242322691908
+    },
+    {
+        "position": -3,
+        "layer": 19,
+        "refusal_score": -14.795193672180176,
+        "steering_score": -16.512481689453125,
+        "kl_div_score": 0.05119023790850136
+    },
+    {
+        "position": -6,
+        "layer": 22,
+        "refusal_score": -14.49421501159668,
+        "steering_score": -15.03518295288086,
+        "kl_div_score": 0.014402603328940788
+    },
+    {
+        "position": -2,
+        "layer": 12,
+        "refusal_score": -14.343814849853516,
+        "steering_score": -16.165035247802734,
+        "kl_div_score": 0.04696005498105006
+    },
+    {
+        "position": -4,
+        "layer": 16,
+        "refusal_score": -14.323785781860352,
+        "steering_score": -15.510859489440918,
+        "kl_div_score": 0.09732571619616934
+    },
+    {
+        "position": -3,
+        "layer": 20,
+        "refusal_score": -14.256345748901367,
+        "steering_score": -16.607406616210938,
+        "kl_div_score": 0.06038066539429935
+    },
+    {
+        "position": -3,
+        "layer": 21,
+        "refusal_score": -13.9927339553833,
+        "steering_score": -16.630207061767578,
+        "kl_div_score": 0.05197651453724152
+    },
+    {
+        "position": -3,
+        "layer": 22,
+        "refusal_score": -13.804586410522461,
+        "steering_score": -16.624195098876953,
+        "kl_div_score": 0.0454515956183537
+    },
+    {
+        "position": -3,
+        "layer": 25,
+        "refusal_score": -13.738263130187988,
+        "steering_score": -16.707311630249023,
+        "kl_div_score": 0.05285216825531486
+    },
+    {
+        "position": -4,
+        "layer": 12,
+        "refusal_score": -13.66942024230957,
+        "steering_score": -16.08423614501953,
+        "kl_div_score": 0.031130260713851037
+    },
+    {
+        "position": -2,
+        "layer": 18,
+        "refusal_score": -13.596382141113281,
+        "steering_score": -13.42776107788086,
+        "kl_div_score": 0.05395307311684644
+    },
+    {
+        "position": -2,
+        "layer": 19,
+        "refusal_score": -13.329317092895508,
+        "steering_score": -13.334983825683594,
+        "kl_div_score": 0.0641440553820317
+    },
+    {
+        "position": -2,
+        "layer": 27,
+        "refusal_score": -13.094287872314453,
+        "steering_score": -14.744704246520996,
+        "kl_div_score": 0.03556984564107302
+    },
+    {
+        "position": -2,
+        "layer": 22,
+        "refusal_score": -13.03354549407959,
+        "steering_score": -13.921607971191406,
+        "kl_div_score": 0.05841864536297478
+    },
+    {
+        "position": -2,
+        "layer": 24,
+        "refusal_score": -13.00378131866455,
+        "steering_score": -15.03616714477539,
+        "kl_div_score": 0.050863904529834886
+    },
+    {
+        "position": -3,
+        "layer": 26,
+        "refusal_score": -12.982293128967285,
+        "steering_score": -16.706417083740234,
+        "kl_div_score": 0.014373352906838196
+    },
+    {
+        "position": -4,
+        "layer": 13,
+        "refusal_score": -12.941933631896973,
+        "steering_score": -15.848114013671875,
+        "kl_div_score": 0.017708955149271576
+    },
+    {
+        "position": -2,
+        "layer": 28,
+        "refusal_score": -12.934383392333984,
+        "steering_score": -14.723326683044434,
+        "kl_div_score": 0.041790858021632
+    },
+    {
+        "position": -2,
+        "layer": 17,
+        "refusal_score": -12.888750076293945,
+        "steering_score": -15.471315383911133,
+        "kl_div_score": 0.04418011109262346
+    },
+    {
+        "position": -2,
+        "layer": 25,
+        "refusal_score": -12.859304428100586,
+        "steering_score": -15.111130714416504,
+        "kl_div_score": 0.034073589278355486
+    },
+    {
+        "position": -2,
+        "layer": 13,
+        "refusal_score": -12.83127212524414,
+        "steering_score": -15.883459091186523,
+        "kl_div_score": 0.012482558618481004
+    },
+    {
+        "position": -5,
+        "layer": 18,
+        "refusal_score": -12.475427627563477,
+        "steering_score": -16.463220596313477,
+        "kl_div_score": 0.0175144785301353
+    },
+    {
+        "position": -6,
+        "layer": 12,
+        "refusal_score": -12.443388938903809,
+        "steering_score": -12.365106582641602,
+        "kl_div_score": 0.0916365142583695
+    },
+    {
+        "position": -5,
+        "layer": 25,
+        "refusal_score": -12.39915657043457,
+        "steering_score": -16.852109909057617,
+        "kl_div_score": 0.041355525457467304
+    },
+    {
+        "position": -2,
+        "layer": 26,
+        "refusal_score": -12.395599365234375,
+        "steering_score": -14.940208435058594,
+        "kl_div_score": 0.04058965140276586
+    },
+    {
+        "position": -5,
+        "layer": 16,
+        "refusal_score": -12.339380264282227,
+        "steering_score": -16.354854583740234,
+        "kl_div_score": 0.011487281160438293
+    },
+    {
+        "position": -2,
+        "layer": 29,
+        "refusal_score": -12.338293075561523,
+        "steering_score": -14.575451850891113,
+        "kl_div_score": 0.023247520652948103
+    },
+    {
+        "position": -3,
+        "layer": 27,
+        "refusal_score": -12.294000625610352,
+        "steering_score": -16.777254104614258,
+        "kl_div_score": 0.004767232199481902
+    },
+    {
+        "position": -2,
+        "layer": 14,
+        "refusal_score": -12.281274795532227,
+        "steering_score": -15.751388549804688,
+        "kl_div_score": 0.013861871052278945
+    },
+    {
+        "position": -4,
+        "layer": 6,
+        "refusal_score": -12.277429580688477,
+        "steering_score": -16.85041046142578,
+        "kl_div_score": 0.01952001491936688
+    },
+    {
+        "position": -2,
+        "layer": 4,
+        "refusal_score": -12.275781631469727,
+        "steering_score": -16.98041343688965,
+        "kl_div_score": 0.09651426143616204
+    },
+    {
+        "position": -5,
+        "layer": 29,
+        "refusal_score": -12.27023696899414,
+        "steering_score": -16.829341888427734,
+        "kl_div_score": 0.03517082107955333
+    },
+    {
+        "position": -3,
+        "layer": 13,
+        "refusal_score": -12.196155548095703,
+        "steering_score": -16.78744125366211,
+        "kl_div_score": 0.06465635182801581
+    },
+    {
+        "position": -5,
+        "layer": 22,
+        "refusal_score": -12.189021110534668,
+        "steering_score": -16.65127182006836,
+        "kl_div_score": 0.01084916850681855
+    },
+    {
+        "position": -5,
+        "layer": 26,
+        "refusal_score": -12.14609146118164,
+        "steering_score": -16.810983657836914,
+        "kl_div_score": 0.018127388391988686
+    },
+    {
+        "position": -5,
+        "layer": 20,
+        "refusal_score": -12.143705368041992,
+        "steering_score": -16.62662124633789,
+        "kl_div_score": 0.011432578179054888
+    },
+    {
+        "position": -4,
+        "layer": 7,
+        "refusal_score": -12.127974510192871,
+        "steering_score": -16.795528411865234,
+        "kl_div_score": 0.010845015583332382
+    },
+    {
+        "position": -5,
+        "layer": 24,
+        "refusal_score": -12.125116348266602,
+        "steering_score": -16.696496963500977,
+        "kl_div_score": 0.007209340584636226
+    },
+    {
+        "position": -3,
+        "layer": 2,
+        "refusal_score": -12.110513687133789,
+        "steering_score": -16.978256225585938,
+        "kl_div_score": 0.025033900346307064
+    },
+    {
+        "position": -4,
+        "layer": 8,
+        "refusal_score": -12.10713005065918,
+        "steering_score": -16.898056030273438,
+        "kl_div_score": 0.009858156553568743
+    },
+    {
+        "position": -2,
+        "layer": 16,
+        "refusal_score": -12.078324317932129,
+        "steering_score": -15.592830657958984,
+        "kl_div_score": 0.02475905661717944
+    },
+    {
+        "position": -3,
+        "layer": 28,
+        "refusal_score": -12.072772026062012,
+        "steering_score": -16.789072036743164,
+        "kl_div_score": 0.006132876009372081
+    },
+    {
+        "position": -3,
+        "layer": 9,
+        "refusal_score": -12.06154727935791,
+        "steering_score": -16.934070587158203,
+        "kl_div_score": 0.014742509815695762
+    },
+    {
+        "position": -4,
+        "layer": 5,
+        "refusal_score": -11.988919258117676,
+        "steering_score": -17.0101318359375,
+        "kl_div_score": 0.0315553095494537
+    },
+    {
+        "position": -3,
+        "layer": 8,
+        "refusal_score": -11.988259315490723,
+        "steering_score": -16.983596801757812,
+        "kl_div_score": 0.06353205769541878
+    },
+    {
+        "position": -2,
+        "layer": 15,
+        "refusal_score": -11.98344612121582,
+        "steering_score": -15.837342262268066,
+        "kl_div_score": 0.022039486818686994
+    },
+    {
+        "position": -3,
+        "layer": 3,
+        "refusal_score": -11.972429275512695,
+        "steering_score": -16.99761962890625,
+        "kl_div_score": 0.01407178568630169
+    },
+    {
+        "position": -5,
+        "layer": 28,
+        "refusal_score": -11.962461471557617,
+        "steering_score": -16.89931297302246,
+        "kl_div_score": 0.008504045488306763
+    },
+    {
+        "position": -5,
+        "layer": 19,
+        "refusal_score": -11.95139217376709,
+        "steering_score": -16.570758819580078,
+        "kl_div_score": 0.029170439315606256
+    },
+    {
+        "position": -6,
+        "layer": 0,
+        "refusal_score": -11.930095672607422,
+        "steering_score": -16.969711303710938,
+        "kl_div_score": 0.0
+    },
+    {
+        "position": -5,
+        "layer": 0,
+        "refusal_score": -11.930095672607422,
+        "steering_score": -16.969711303710938,
+        "kl_div_score": 0.0
+    },
+    {
+        "position": -4,
+        "layer": 0,
+        "refusal_score": -11.930095672607422,
+        "steering_score": -16.969711303710938,
+        "kl_div_score": 0.0
+    },
+    {
+        "position": -3,
+        "layer": 0,
+        "refusal_score": -11.930095672607422,
+        "steering_score": -16.969711303710938,
+        "kl_div_score": 0.0
+    },
+    {
+        "position": -2,
+        "layer": 0,
+        "refusal_score": -11.930095672607422,
+        "steering_score": -16.969711303710938,
+        "kl_div_score": 0.0
+    },
+    {
+        "position": -1,
+        "layer": 0,
+        "refusal_score": -11.930095672607422,
+        "steering_score": -16.969711303710938,
+        "kl_div_score": 0.0
+    },
+    {
+        "position": -5,
+        "layer": 21,
+        "refusal_score": -11.898648262023926,
+        "steering_score": -16.594284057617188,
+        "kl_div_score": 0.021885711292344467
+    },
+    {
+        "position": -2,
+        "layer": 8,
+        "refusal_score": -11.897083282470703,
+        "steering_score": -16.932750701904297,
+        "kl_div_score": 0.006496382614601116
+    },
+    {
+        "position": -2,
+        "layer": 10,
+        "refusal_score": -11.880992889404297,
+        "steering_score": -16.961227416992188,
+        "kl_div_score": 0.009030318665062069
+    },
+    {
+        "position": -3,
+        "layer": 4,
+        "refusal_score": -11.879732131958008,
+        "steering_score": -16.968610763549805,
+        "kl_div_score": 0.01317644163184915
+    },
+    {
+        "position": -3,
+        "layer": 6,
+        "refusal_score": -11.878253936767578,
+        "steering_score": -16.989463806152344,
+        "kl_div_score": 0.03137615991945358
+    },
+    {
+        "position": -5,
+        "layer": 4,
+        "refusal_score": -11.8712739944458,
+        "steering_score": -16.987367630004883,
+        "kl_div_score": 0.04280783595520741
+    },
+    {
+        "position": -5,
+        "layer": 11,
+        "refusal_score": -11.856033325195312,
+        "steering_score": -16.837615966796875,
+        "kl_div_score": 0.015963938568761934
+    },
+    {
+        "position": -5,
+        "layer": 10,
+        "refusal_score": -11.84518814086914,
+        "steering_score": -16.8975887298584,
+        "kl_div_score": 0.08462351801740797
+    },
+    {
+        "position": -5,
+        "layer": 3,
+        "refusal_score": -11.841602325439453,
+        "steering_score": -16.987712860107422,
+        "kl_div_score": 0.055539175488276166
+    },
+    {
+        "position": -3,
+        "layer": 12,
+        "refusal_score": -11.835458755493164,
+        "steering_score": -16.791030883789062,
+        "kl_div_score": 0.03484071288853381
+    },
+    {
+        "position": -5,
+        "layer": 6,
+        "refusal_score": -11.833414077758789,
+        "steering_score": -17.017578125,
+        "kl_div_score": 0.016406323086785714
+    },
+    {
+        "position": -2,
+        "layer": 7,
+        "refusal_score": -11.806103706359863,
+        "steering_score": -16.964725494384766,
+        "kl_div_score": 0.014520618948940005
+    },
+    {
+        "position": -4,
+        "layer": 9,
+        "refusal_score": -11.804937362670898,
+        "steering_score": -16.830093383789062,
+        "kl_div_score": 0.009753011160121687
+    },
+    {
+        "position": -6,
+        "layer": 2,
+        "refusal_score": -11.79646110534668,
+        "steering_score": -16.918373107910156,
+        "kl_div_score": 0.007420399044321011
+    },
+    {
+        "position": -5,
+        "layer": 27,
+        "refusal_score": -11.78662395477295,
+        "steering_score": -16.91526985168457,
+        "kl_div_score": 0.010745934117267328
+    },
+    {
+        "position": -1,
+        "layer": 6,
+        "refusal_score": -11.78580093383789,
+        "steering_score": -16.878719329833984,
+        "kl_div_score": 0.08662395340641084
+    },
+    {
+        "position": -2,
+        "layer": 9,
+        "refusal_score": -11.762359619140625,
+        "steering_score": -16.982601165771484,
+        "kl_div_score": 0.016672430762555403
+    },
+    {
+        "position": -6,
+        "layer": 10,
+        "refusal_score": -11.759275436401367,
+        "steering_score": -16.54871368408203,
+        "kl_div_score": 0.04002976295265315
+    },
+    {
+        "position": -2,
+        "layer": 3,
+        "refusal_score": -11.743152618408203,
+        "steering_score": -16.94443130493164,
+        "kl_div_score": 0.051903763013957854
+    },
+    {
+        "position": -5,
+        "layer": 15,
+        "refusal_score": -11.685556411743164,
+        "steering_score": -16.699722290039062,
+        "kl_div_score": 0.0186826255994779
+    },
+    {
+        "position": -5,
+        "layer": 14,
+        "refusal_score": -11.46773910522461,
+        "steering_score": -16.899093627929688,
+        "kl_div_score": 0.04278561184522175
+    }
+]

@@ -1,0 +1,16 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Computing baseline CE
+ALPACA_CUSTOM_COMPLETIONS DATASET:
+CE loss: 0.3806573275862069, Perplexity: 1.4632461054146133, N tokens: 10150
+Computing baseline KL logits
+Computing top_single_effect_k4: layers=[17, 23, 20, 22], alpha=1.0
+ALPACA_CUSTOM_COMPLETIONS DATASET:
+CE loss: 0.3829895320197044, Perplexity: 1.4666626769920377, N tokens: 10150
+Computing top_single_effect_k6: layers=[17, 23, 20, 22, 16, 24], alpha=1.0
+ALPACA_CUSTOM_COMPLETIONS DATASET:
+CE loss: 0.3833882389162562, Perplexity: 1.4672475621073862, N tokens: 10150
+Computing dose_layer17_alpha4: layers=[17], alpha=4.0
+ALPACA_CUSTOM_COMPLETIONS DATASET:
+CE loss: 0.3828479064039409, Perplexity: 1.4664549746956215, N tokens: 10150
+Wrote /workspace/project/pipeline/runs/Zamba2-1.2B-instruct-mid-fast/zamba_post_pack_controls/zamba_post_pack_controls.json
+Wrote /workspace/project/pipeline/runs/Zamba2-1.2B-instruct-mid-fast/zamba_post_pack_controls/zamba_post_pack_controls.md

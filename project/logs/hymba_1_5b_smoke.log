@@ -1,0 +1,44 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Hookable modules: blocks=32, attention=0, ssm=32, mlp=32, router=0
+  0%|                                                                                                                                                                                                                                                                                                                                                                                                                          | 0/2 [00:00<?, ?it/s]  0%|                                                                                                                                                                                                                                                                                                                                                                                                                          | 0/2 [00:00<?, ?it/s]
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/workspace/hybrids-refusal-direction/pipeline/run_pipeline.py", line 231, in <module>
+    run_pipeline(model_path=args.model_path)
+  File "/workspace/hybrids-refusal-direction/pipeline/run_pipeline.py", line 188, in run_pipeline
+    candidate_directions = generate_and_save_candidate_directions(cfg, model_base, harmful_train, harmless_train)
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/hybrids-refusal-direction/pipeline/run_pipeline.py", line 73, in generate_and_save_candidate_directions
+    mean_diffs = generate_directions(
+                 ^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/hybrids-refusal-direction/pipeline/submodules/generate_directions.py", line 54, in generate_directions
+    mean_diffs = get_mean_diff(model_base.model, model_base.tokenizer, harmful_instructions, harmless_instructions, model_base.tokenize_instructions_fn, model_base.model_block_modules, batch_size=batch_size, positions=list(range(-len(model_base.eoi_toks), 0)))
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/hybrids-refusal-direction/pipeline/submodules/generate_directions.py", line 43, in get_mean_diff
+    mean_activations_harmful = get_mean_activations(model, tokenizer, harmful_instructions, tokenize_instructions_fn, block_modules, batch_size=batch_size, positions=positions)
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/hybrids-refusal-direction/pipeline/submodules/generate_directions.py", line 35, in get_mean_activations
+    model(
+  File "/usr/local/lib/python3.12/dist-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/.cache/huggingface/modules/transformers_modules/nvidia/Hymba_hyphen_1_dot_5B_hyphen_Instruct/bc2d2b43bc73d62ad8bfc9e6a3dcc26ab0795e77/modeling_hymba.py", line 2494, in forward
+    outputs = self.model(
+              ^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/.cache/huggingface/modules/transformers_modules/nvidia/Hymba_hyphen_1_dot_5B_hyphen_Instruct/bc2d2b43bc73d62ad8bfc9e6a3dcc26ab0795e77/modeling_hymba.py", line 2242, in forward
+    attention_mask, inputs_embeds, position_ids = shift_zeros_to_front(attention_mask, inputs_embeds, position_ids)
+                                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/.cache/huggingface/modules/transformers_modules/nvidia/Hymba_hyphen_1_dot_5B_hyphen_Instruct/bc2d2b43bc73d62ad8bfc9e6a3dcc26ab0795e77/modeling_hymba.py", line 2064, in shift_zeros_to_front
+    shifted_states[b] = row_states[new_order]
+    ~~~~~~~~~~~~~~^^^
+RuntimeError: The expanded size of the tensor (179) must match the existing size (51) at non-singleton dimension 0.  Target sizes: [179, 1600].  Tensor sizes: [51, 1600]

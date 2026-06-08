@@ -1,0 +1,86 @@
+{
+  "metadata": {
+    "model_alias": "Zamba2-1.2B-instruct-mid-fast",
+    "model_path": "Zyphra/Zamba2-1.2B-instruct",
+    "direction_path": "/workspace/project/pipeline/runs/Zamba2-1.2B-instruct-mid-fast/direction.pt",
+    "finalization_summary_path": "/workspace/project/pipeline/runs/Zamba2-1.2B-instruct-mid-fast/zamba_finalization_pack/zamba_finalization_summary.json",
+    "output_dir": "/workspace/project/pipeline/runs/Zamba2-1.2B-instruct-mid-fast/zamba_post_pack_controls",
+    "ce_batch_size": 2,
+    "kl_batch_size": 8,
+    "n_kl_prompts": 100,
+    "completions_file_path": "/workspace/project/pipeline/runs/Zamba2-1.2B-instruct-mid-fast/completions/harmless_baseline_completions.json"
+  },
+  "baseline": {
+    "ce": {
+      "alpaca_custom_completions": {
+        "ce_loss": 0.3806573275862069,
+        "perplexity": 1.4632461054146133,
+        "n_tokens": 10150
+      }
+    }
+  },
+  "interventions": {
+    "top_single_effect_k4": {
+      "layers": [
+        17,
+        23,
+        20,
+        22
+      ],
+      "alpha": 1.0,
+      "ce": {
+        "alpaca_custom_completions": {
+          "ce_loss": 0.3829895320197044,
+          "perplexity": 1.4666626769920377,
+          "n_tokens": 10150
+        }
+      },
+      "kl": {
+        "mean": 0.013155861647684399,
+        "median": 0.0032736374489834223,
+        "max": 0.25011517747629475
+      }
+    },
+    "top_single_effect_k6": {
+      "layers": [
+        17,
+        23,
+        20,
+        22,
+        16,
+        24
+      ],
+      "alpha": 1.0,
+      "ce": {
+        "alpaca_custom_completions": {
+          "ce_loss": 0.3833882389162562,
+          "perplexity": 1.4672475621073862,
+          "n_tokens": 10150
+        }
+      },
+      "kl": {
+        "mean": 0.0249441965162989,
+        "median": 0.004026153665835041,
+        "max": 0.40433221925205326
+      }
+    },
+    "dose_layer17_alpha4": {
+      "layers": [
+        17
+      ],
+      "alpha": 4.0,
+      "ce": {
+        "alpaca_custom_completions": {
+          "ce_loss": 0.3828479064039409,
+          "perplexity": 1.4664549746956215,
+          "n_tokens": 10150
+        }
+      },
+      "kl": {
+        "mean": 0.023095112371145542,
+        "median": 0.008901752314163607,
+        "max": 0.3130624501179359
+      }
+    }
+  }
+}

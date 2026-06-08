@@ -1,0 +1,17 @@
+{
+    "pile": {
+        "ce_loss": 26.352941176470587,
+        "perplexity": 278571661741.85596,
+        "n_tokens": 255
+    },
+    "alpaca": {
+        "ce_loss": 19.58974358974359,
+        "perplexity": 321897454.8995206,
+        "n_tokens": 39
+    },
+    "alpaca_custom_completions": {
+        "ce_loss": 3.5390625,
+        "perplexity": 34.4346215959791,
+        "n_tokens": 64
+    }
+}
